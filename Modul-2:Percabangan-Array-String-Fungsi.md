@@ -1,4 +1,4 @@
-## Daftar Isi
+# Daftar Isi
 
 - [Control Flow](#control-flow)
 - [Percabangan](#percabangan)
