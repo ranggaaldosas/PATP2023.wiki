@@ -9,3 +9,8 @@
 * String
 * Fungsi 
 
+### Modul 3
+[Lihat modul](https://github.com/ranggaaldosas/PATP2023/wiki/Modul-3:Rekursif-dan-Perulangan)
+* Perulangan
+* Fungsi Rekursif
+
