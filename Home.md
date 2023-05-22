@@ -14,3 +14,8 @@
 * Perulangan
 * Fungsi Rekursif
 
+### Modul 4
+[Lihat modul](https://github.com/ranggaaldosas/PATP2023/wiki/Modul-3:Struct-Pointer-dan-Malloc)
+* Struct
+* Pointer
+* Malloc
