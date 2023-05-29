@@ -19,3 +19,8 @@
 * Struct
 * Pointer
 * Malloc
+
+### Modul 5
+[Lihat modul](https://github.com/ranggaaldosas/PATP2023/wiki/Modul-5:-Sorting)
+* Sorting
+
