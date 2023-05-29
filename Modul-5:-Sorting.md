@@ -1,5 +1,5 @@
-## Table of Contents
-- [Sorting Algorithms](#sorting-algorithms)
+## Daftar Isi
+- [Algoritma Sorting](#algoritma-sorting)
   + [Bubble Sort](#bubble-sort)
   + [Insertion Sort](#insertion-sort)
   + [Merge Sort](#merge-sort)
@@ -7,23 +7,23 @@
 
 ***
 
-# Sorting Algorithms
+# Algoritma Sorting
 
 ## Bubble Sort
 
-The **Bubble Sort** algorithm is a sorting process that gradually moves to the right position, that's why it's called Bubble. This algorithm will sort data from largest to smallest (**ascending**) or vice versa (**descending**).
+Algoritma **Bubble Sort** merupakan proses pengurutan yang secara berangsur-angsur berpindah ke posisi yang tepat, karena itulah dinamakan Bubble yang artinya gelembung. Algoritma ini akan mengurutkan data dari yang terbesar ke yang terkecil (_ascending_) atau sebaliknya (_descending_).
 
-In simple terms, **the Bubble Sort algorithm sorts by continuously exchanging data with adjacent data until there are no more changes**. Bubble Sort is a simple sorting method, but it is an inefficient sorting method because when sorting very large data the processing could be very slow.
+Secara sederhana, **algoritma Bubble Sort adalah pengurutan dengan cara pertukaran data dengan data di sebelahnya secara terus menerus hingga tidak ada lagi perubahan**. Bubble Sort adalah metode _sorting_ yang sederhana, namun merupakan metode pengurutan yang tidak efisien karena ketika mengurutkan data yang sangat besar akan sangat lambat prosesnya.
 
-The properties of the Bubble Sort algorithm are as follows:
-1. The number of iterations is equal to the number of numbers minus 1.
-2. In each iteration, the number of exchanges is equal to the number of numbers.
-3. In the Bubble Sort algorithm, even though the number sequence is already sorted, the sorting process will still be carried out.
-4. There is no significant difference between ascending and descending Bubble Sort algorithms.
+Sifat algoritma Bubble Sort adalah sebagai berikut:
+1. Jumlah iterasi sama dengan banyaknya bilangan dikurang 1.
+2. Di setiap iterasi, jumlah pertukaran bilangannya sama dengan jumlah banyaknya bilangan.
+3. Dalam algoritma Bubble Sort, meskipun deretan bilangan tersebut sudah terurut, proses _sorting_ akan tetap dilakukan.
+4. Tidak ada perbedaan cara yang berarti untuk teknik algoritma Bubble Sort _ascending_ dan _descending_.
 
 ![bubble](https://github.com/AlproITS/DasarPemrograman/blob/master/img/bubblesort.PNG)
 
-**Bubble Sort implementation**:
+**Implementasi Bubble Sort**:
 ```c
 void swap(int *xp, int *yp) {
    int temp = *xp;
@@ -32,7 +32,7 @@ void swap(int *xp, int *yp) {
 }
 
 void bubbleSort(int arr[], int n) {
-   int i, j, swapped;        // optimized with bool `swapped`:
+   int i, j, swapped;        // dioptimasi dengan bool `swapped`:
    for (i = 0; i < n-1; i++) {
       swapped = 0;
       for (j = 0; j < n-i-1; j++) {
@@ -49,15 +49,15 @@ void bubbleSort(int arr[], int n) {
 
 ## Insertion Sort
 
-**Insertion Sort** is a type of sort that is similar to when you sort playing cards in hand. This algorithm compares the first two data elements, sorts them, then checks the next data elements one by one and compares them with the sorted data elements. The basic idea of this algorithm is to find the "right" place for each element of the array.
+**Insertion Sort** merupakan salah satu jenis sort yang mirip seperti saat kalian melakukan pengurutan kartu remi di tangan. Algoritma ini dua elemen data pertama, mengurutkannya, kemudian mengecek elemen data berikutnya satu persatu dan membandingkannya dengan elemen data yang telah diurutkan. Ide dasar dari algoritma ini adalah mencari tempat yang “tepat” untuk setiap elemen array.
 
-In general, the Insertion Sort algorithm steps are as follows.
-1. Get elements from the ith array.
-2. Put in the previous sequence (arr [… i-1]) that has been sorted in the appropriate place.
+Secara umum, langkah-langkah algoritma insertion sort adalah sebagai berikut.
+1. Ambil elemen dari array ke-i.
+2. Taruh di urutan sebelumnya ( arr[ …i-1] ) yang telah diurutkan di tempat yang sesuai.
 
 ![insertion](https://github.com/AlproITS/DasarPemrograman/blob/master/img/insertionsort.PNG)
 
-**Insertion Sort implementation**:
+**Implementasi Insertion Sort**:
 ```c
 void insertionSort(int arr[]. int n) {
    int i, key, j;
@@ -76,9 +76,9 @@ void insertionSort(int arr[]. int n) {
 
 ## Merge Sort
 
-**Merge Sort** is a sorting algorithm which is done recursively by dividing an array into 2 parts, merging the two parts, then merging the two arrays.
+**Merge Sort** adalah algoritma sorting yang dilakukan secara rekursif dengan membagi array menjadi 2 bagian, melakukan merge-sort pada 2 bagian tersebut, lalu melakukan merge pada kedua array tersebut.
 
-Formally, the merge sort process can be written as follows:
+Secara formal, proses merge sort dapat dituliskan sebagai berikut:
 ```
 Sort(L,R):
 
@@ -90,23 +90,23 @@ If(R > L):
   4. Merge(L,R)
 ```
 
-**More detailed explanation and implementation**: [https://www.interviewbit.com/tutorial/merge-sort-algorithm/](https://www.interviewbit.com/tutorial/merge-sort-algorithm/)
+**Penjelasan lebih detail dan contoh implementasi**: [https://www.interviewbit.com/tutorial/merge-sort-algorithm/](https://www.interviewbit.com/tutorial/merge-sort-algorithm/)
 
-Example of a recursion flow for Merge Sort on an 8-element array:
+Contoh alur rekursi untuk Merge Sort pada array dengan 8 elemen:
 
 ![merge](https://github.com/AlproITS/DasarPemrograman/blob/master/img/mergesort.PNG)
 
-At each stage, a merge process will be carried out. The merge process is done by sorting naively by taking advantage of the fact that the two partitioned arrays are already sorted.
+Pada setiap tahap, akan dilakukan proses _merge_. Proses _merge_ dilakukan dengan mengurutkan secara naif dengan memanfaatkan fakta bahwa kedua array hasil partisi sudah terurut.
 
-Because every time the array size is halved, the maximum recursion depth is **log2 (N)**.
+Karena setiap kali rekursi ukuran array menjadi setengahnya, maka kedalaman maksimal rekursi adalah **log2(N)**.
 
-Because at each stage of recursion there are N total of merge processes, the total complexity of ordering using Merge Sort is **N log2 (N)**.
+Karena di setiap tahap rekursi total proses _merge_ yang dilakukan ada sebanyak N, maka total kompleksitas pengurutan menggunakan Merge Sort adalah **N log2(N)**.
 
 ## Quick Sort
 
-Similar to Merge Sort, **Quick Sort** is a sorting algorithm that is performed recursively and uses the Divide and Conquer principle.
+Mirip seperti Merge Sort, **Quick Sort** adalah algoritma sorting yang dilakukan secara rekursif dan menggunakan prinsip Divide and Conquer.
 
-Formally, the Quick Sort process can be written as follows:
+Secara formal, proses Quick Sort dapat dituliskan sebagai berikut:
 ```
 Sort(L,R)
 
@@ -117,28 +117,28 @@ If (R > L):
   3. Sort(M + 1,R)
 ```
 
-As for the partitions, it can be written as follows:
+Sedangkan untuk bagian partisi dapat dituliskan sebagai berikut:
 ```
-Partition(L,R):
+Partisi(L,R):
 
   1. Pivot = arr[L]
   2. storeIndex = L + 1
-  3. Iteration from L + 1 to R, if arr[i] < pivot, continue to Step 4.
+  3. Iterasi i dari L + 1 sampai R, jika arr[i] < pivot, lanjut ke step 4.
   4. swap(arr[i],arr[storeIndex])
   5. storeIndex = storeIndex + 1
-  6. If i is still less than or equal to R, go back to Step 3. Otherwise, continue to Step 7
+  6. Jika i masih kurang dari atau sama dengan R, kembali ke step 3. Jika tidak, lanjut ke step 7
   7. swap(arr[L],arr[storeIndex - 1])
   8. Return storeIndex - 1
 ```
 
-Regarding the partitioning process, there are various ways of selecting pivots. It is possible to use leftmost data (as demonstrated above), rightmost data, or random data, depending on the implementation you think is best.
+Terkait proses partisi, terdapat berbagai cara dalam pemilihan pivot. Bisa saja menggunakan data paling kiri (seperti di atas), data paling kanan, atau data _random_, tergantung implementasi masing-masing.
 
-**More detailed explanation and implementation**: [https://www.interviewbit.com/tutorial/quicksort-algorithm/](https://www.interviewbit.com/tutorial/quicksort-algorithm/)
+**Penjelasan lebih detail dan contoh implementasi**: [https://www.interviewbit.com/tutorial/quicksort-algorithm/](https://www.interviewbit.com/tutorial/quicksort-algorithm/)
 
 ---
 
-On average, the total complexity of Quick Sort is **O (N log2 (N))**. Even so, the worst complexity of Quick Sort is **O (N2)**. The partitioning process by selecting a random index as the pivot proved to be quite efficient to make **Quick Sort** done in complexity **O (N log2 (N))**.
+Jika dirata-rata, total kompleksitas dari Quick Sort adalah **O(N log2(N))**. Meskipun begitu, kompleksitas terburuk dari Quick Sort adalah **O(N2)**. Proses partisi dengan cara memilih index random sebagai pivot terbukti cukup efisien untuk membuat **Quick Sort** dilakukan dalam kompleksitas **O(N log2(N))**.
 
-Merge Sort and Quick Sort are the most commonly used sorting algorithms because they have very good efficiency even though there are more efficient algorithms such as Radix Sort. Meanwhile, Bubble Sort and Insertion Sort are almost never used. The algorithm should only be studied for knowledge only.
+Merge Sort dan Quick Sort adalah algoritma _sorting_ yang paling umum dipakai karena memiliki efisiensi yang sangat baik meskipun terdapat algoritma yang lebih efisien seperti Radix Sort. Sedangkan untuk Bubble Sort dan Insertion Sort hampir tidak pernah dipakai. Algoritma tersebut sebaiknya hanya dipelajari untuk pengetahuan saja.
 
-Between Merge Sort and Quick Sort, the use of Quick Sort is often preferred because Quick Sort is an **in-place sorting algorithm**, which means that it does not require additional memory in its implementation, unlike Merge Sort which requires additional memory with a size that is linear to the array that will be sorted.
+Di antara Merge Sort dan Quick Sort, penggunaan Quick Sort sering kali lebih dipilih dikarenakan Quick Sort adalah algoritma pengurutan yang bersifat _in-place_ yang berarti tidak membutuhkan memori tambahan dalam implementasinya, tidak seperti Merge Sort yang membutuhkan memori tambahan dengan ukuran yang linear terhadap array yang akan di-_sort_.
