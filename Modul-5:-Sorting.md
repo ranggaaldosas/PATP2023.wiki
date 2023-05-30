@@ -35,9 +35,9 @@ Sifat algoritma Bubble Sort adalah sebagai berikut:
 **Pseudocode Bubble Sort**:
 ```c
 bubbleSort(array)
-  for i <- 1 to indexOfLastUnsortedElement-1
-    if leftElement > rightElement
-      swap leftElement and rightElement
+  untuk i <- 1 hingga indeksTerakhirElemenBelumTerurut-1
+    jika elemenKiri > elemenKanan
+      tukar elemenKiri dengan elemenKanan
 end bubbleSort
 ```
 
@@ -143,13 +143,13 @@ Secara umum, langkah-langkah algoritma insertion sort adalah sebagai berikut.
 **Pseudocode Insertion Sort**:
 ```c
 insertionSort(array)
-  mark first element as sorted
-  for each unsorted element X
-    'extract' the element X
-    for j <- lastSortedIndex down to 0
-      if current element j > X
-        move sorted element to the right by 1
-    break loop and insert X here
+  tandai elemen pertama sebagai terurut
+  untuk setiap elemen X yang belum terurut
+    'ekstrak' elemen X
+    untuk j <- indeksTerakhirTerurut ke 0
+      jika elemen saat ini j > X
+        pindahkan elemen terurut ke kanan sebanyak 1
+    break loop dan sisipkan X di sini
 end insertionSort
 ```
 
@@ -213,6 +213,11 @@ int main() {
     
     return 0;
 }
+```
+```
+Masukkan jumlah elemen array: 3
+Masukkan elemen-elemen array: 1 5 3
+Array setelah diurutkan menggunakan Insertion Sort: 1 3 5 
 ```
 
 ## Merge Sort
