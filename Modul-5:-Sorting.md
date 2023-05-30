@@ -8,6 +8,7 @@
 ***
 
 # Algoritma Sorting
+![sorting](https://miro.medium.com/v2/resize:fit:720/1*bPpvELo9_QqQsDz7CSbwXQ.gif)
 
 ## Bubble Sort
 
