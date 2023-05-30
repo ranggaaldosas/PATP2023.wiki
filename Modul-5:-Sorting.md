@@ -67,6 +67,19 @@ Secara umum, langkah-langkah algoritma insertion sort adalah sebagai berikut.
 
 ![insertion](https://github.com/AlproITS/DasarPemrograman/blob/master/img/insertionsort.PNG)
 
+**Pseudocode Insertion Sort**:
+```c
+insertionSort(array)
+  mark first element as sorted
+  for each unsorted element X
+    'extract' the element X
+    for j <- lastSortedIndex down to 0
+      if current element j > X
+        move sorted element to the right by 1
+    break loop and insert X here
+end insertionSort
+```
+
 **Implementasi Insertion Sort**:
 ```c
 void insertionSort(int arr[]. int n) {
