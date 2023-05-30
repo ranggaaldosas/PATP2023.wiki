@@ -8,6 +8,9 @@
 ***
 
 # Algoritma Sorting
+Algoritma Sorting adalah metode atau prosedur yang digunakan untuk mengatur atau mengurutkan elemen-elemen dalam suatu struktur data, seperti array atau daftar, berdasarkan aturan tertentu. Tujuan dari algoritma sorting adalah mengubah urutan acak elemen-elemen menjadi urutan yang teratur, misalnya dari urutan terkecil ke terbesar atau sebaliknya.
+
+Ada berbagai macam algoritma sorting yang telah dikembangkan dengan berbagai kompleksitas dan keunggulan. Beberapa algoritma sorting yang umum digunakan meliputi:
 ![sorting](https://miro.medium.com/v2/resize:fit:720/1*bPpvELo9_QqQsDz7CSbwXQ.gif)
 
 ## Bubble Sort
