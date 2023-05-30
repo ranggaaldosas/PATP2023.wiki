@@ -24,6 +24,11 @@ Sifat algoritma Bubble Sort adalah sebagai berikut:
 
 ![bubble](https://github.com/AlproITS/DasarPemrograman/blob/master/img/bubblesort.PNG)
 
+**Pengaplikasian Bubble Sort:**
+
+* Bubble sort digunakan jika kompleksitas tidak menjadi masalah.
+* Digunakan ketika kode yang pendek dan sederhana diutamakan.
+
 **Pseudocode Bubble Sort**:
 ```c
 bubbleSort(array)
@@ -66,6 +71,11 @@ Secara umum, langkah-langkah algoritma insertion sort adalah sebagai berikut.
 2. Taruh di urutan sebelumnya ( arr[ …i-1] ) yang telah diurutkan di tempat yang sesuai.
 
 ![insertion](https://github.com/AlproITS/DasarPemrograman/blob/master/img/insertionsort.PNG)
+
+**Pengaplikasian Insertion Sort:**
+
+* Insertion sort digunakan ketika array memiliki jumlah elemen yang sedikit.
+* Digunakan ketika hanya ada beberapa elemen yang perlu diurutkan.
 
 **Pseudocode Insertion Sort**:
 ```c
