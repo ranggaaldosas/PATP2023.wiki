@@ -24,6 +24,15 @@ Sifat algoritma Bubble Sort adalah sebagai berikut:
 
 ![bubble](https://github.com/AlproITS/DasarPemrograman/blob/master/img/bubblesort.PNG)
 
+**Pseudocode Bubble Sort**:
+```c
+bubbleSort(array)
+  for i <- 1 to indexOfLastUnsortedElement-1
+    if leftElement > rightElement
+      swap leftElement and rightElement
+end bubbleSort
+```
+
 **Implementasi Bubble Sort**:
 ```c
 void swap(int *xp, int *yp) {
